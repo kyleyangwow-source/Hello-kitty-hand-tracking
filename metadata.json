@@ -1,0 +1,7 @@
+{
+  "name": "hello Kitty demo Sentance display by hand tracking",
+  "description": "Real-time hand tracking visualization identifying fingertips, empowered by Gemini 2.5 for gesture analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
